@@ -1,4 +1,4 @@
-# I really want to use `polyglossia`. What do I have to do?
+# I really want to use `polyglossia`
 
 Set your document language and fonts up like this:
 
@@ -36,5 +36,15 @@ Set your document language and fonts up like this:
     \iffieldbibstring{#1}
       {\bibstring{\thefield{#1}}}
       {\dateeraprintpre{#1}\stripzeros{\thefield{#1}}}}%
+}
+```
+
+# I'm using Australian English and Oxford commas are not printed
+
+By default `biblatex` does not use Oxford commas for languages other than American English. Add this to your preamble (assuming you are using `babel`):
+
+```TeX
+\DefineBibliographyExtras{australian}{%
+  \def\finalandcomma{\addcomma}%
 }
 ```
