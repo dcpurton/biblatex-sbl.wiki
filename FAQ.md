@@ -1,6 +1,4 @@
-# FAQ
-
-## I really want to use `polyglossia`. What do I have to do?
+# I really want to use `polyglossia`. What do I have to do?
 
 Set your document language and fonts up like this:
 
